@@ -62,8 +62,8 @@ Frontend: http://localhost:5173
 
 Backend API: http://127.0.0.1:8000/api
 
-## What I'd do with more time
+<!--  What I'd do with more time
 - Implement a more robust error handling and logging system.
 - Add middleware to the frontend with role-based access logics.
 - Improve the user interface with more interactive elements.
-- Add more unit and end-to-end tests for the front end. 
+- Add more unit and end-to-end tests for the front end. -->
